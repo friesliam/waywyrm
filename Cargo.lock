@@ -74,6 +74,7 @@ dependencies = [
  "arc-swap",
  "crossbeam-channel",
  "windows",
+ "windows-core",
 ]
 
 [[package]]

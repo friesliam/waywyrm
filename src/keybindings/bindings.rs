@@ -111,7 +111,7 @@ fn test_keybindings_struct() -> Keybindings {
     submap.bindings[0x5B].push(Keybinding {
         modmask: ModMask::from_keys(&[]),
         actions_id_p: actions::insert(vec![Action::None]),
-        actions_id_r: actions::insert(vec![Action::None, Action::EndDragWindow]), // also stops window dragging when lifted
+        actions_id_r: actions::insert(vec![Action::None, Action::ExitDragWindowMode]), // also stops window dragging when lifted
         inhibit_p: true,
         inhibit_r: true,
     });
@@ -137,8 +137,8 @@ fn test_keybindings_struct() -> Keybindings {
     // SUPER + LMOUSE = drag window
     submap.bindings[0x01].push(Keybinding {
         modmask: ModMask::from_keys(&[Key::new(0x5B)]),
-        actions_id_p: actions::insert(vec![Action::StartDragWindow]),
-        actions_id_r: actions::insert(vec![Action::EndDragWindow]),
+        actions_id_p: actions::insert(vec![Action::EnterDragWindowMode]),
+        actions_id_r: actions::insert(vec![Action::ExitDragWindowMode]),
         inhibit_p: true,
         inhibit_r: true,
     });

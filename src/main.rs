@@ -3,6 +3,7 @@ mod hooks;
 mod messaging;
 mod actions;
 mod proc;
+mod windows;
 
 use crate::{
     keybindings::{
@@ -18,6 +19,10 @@ use crate::{
     },
     proc::{
         Processor,
+    },
+    windows::{
+        WindowInteraction,
+        WindowInteractionType,
     },
 };
 

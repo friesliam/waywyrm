@@ -46,8 +46,8 @@ impl ActionsID {
 
 pub enum Action {
     None,
-    StartDragWindow,
-    EndDragWindow,
+    EnterDragWindowMode,
+    ExitDragWindowMode,
     CloseFocusedWindow,
     RunScript(PathBuf),
     SwitchSubMap(u8),
