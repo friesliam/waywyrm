@@ -9,6 +9,7 @@ pub use self::{
     interaction::{
         WindowInteraction,
         WindowInteractionType,
+        WindowEdge,
     }
 };
 use windows::Win32::{

@@ -41,7 +41,6 @@ pub extern "system" fn mouse_proc(code: i32, wparam: WPARAM, lparam: LPARAM) -> 
             mouse_move_proc(lparam);
         },
         WM_LBUTTONDOWN => {
-            println!("lclick");
             let key = Key::from_u32(0x01);
             let modmask = hooks::clone_modmask();
             //MOD_MASK.with_borrow_mut(|mods| mods.insert(key)); // don't need because no mouse buttons are mods as of now

@@ -143,6 +143,15 @@ fn test_keybindings_struct() -> Keybindings {
         inhibit_r: true,
     });
 
+    // SUPER + RMOUSE = resize window
+    submap.bindings[0x02].push(Keybinding {
+        modmask: ModMask::from_keys(&[Key::new(0x5B)]),
+        actions_id_p: actions::insert(vec![Action::EnterResizeWindowMode]),
+        actions_id_r: actions::insert(vec![Action::ExitResizeWindowMode]),
+        inhibit_p: true,
+        inhibit_r: true,
+    });
+
     let submaps = vec![submap];
     Keybindings { submaps }
 }

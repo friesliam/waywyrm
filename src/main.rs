@@ -23,6 +23,7 @@ use crate::{
     windows::{
         WindowInteraction,
         WindowInteractionType,
+        WindowEdge,
     },
 };
 

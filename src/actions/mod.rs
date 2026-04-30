@@ -48,6 +48,8 @@ pub enum Action {
     None,
     EnterDragWindowMode,
     ExitDragWindowMode,
+    EnterResizeWindowMode,
+    ExitResizeWindowMode,
     CloseFocusedWindow,
     RunScript(PathBuf),
     SwitchSubMap(u8),
